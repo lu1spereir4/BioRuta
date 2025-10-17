@@ -1,0 +1,4302 @@
+[
+  {
+    "usuario_rut": "1124567-0",
+    "origen": {
+      "nombre": "Punto origen 1",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.051374,
+          -36.831286
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 1",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.021339,
+          -36.854787
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-21T12:08:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2655,
+    "kilometros_ruta": 19.31,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST100",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.308Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.308Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1234567-1",
+    "origen": {
+      "nombre": "Punto origen 2",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.066334,
+          -36.811099
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 2",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.04661,
+          -36.796777
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-22T15:15:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2904,
+    "kilometros_ruta": 18.64,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST101",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1344567-2",
+    "origen": {
+      "nombre": "Punto origen 3",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.071506,
+          -36.843396
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 3",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.058397,
+          -36.853129
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-25T18:01:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1139,
+    "kilometros_ruta": 6.42,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST102",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1454567-3",
+    "origen": {
+      "nombre": "Punto origen 4",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.084682,
+          -36.819508
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 4",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.043933,
+          -36.80627
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T11:15:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2672,
+    "kilometros_ruta": 17.63,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST103",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1564567-4",
+    "origen": {
+      "nombre": "Punto origen 5",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.071688,
+          -36.829914
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 5",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.093855,
+          -36.82427
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-29T14:26:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1818,
+    "kilometros_ruta": 12.18,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST104",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1674567-5",
+    "origen": {
+      "nombre": "Punto origen 6",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.025823,
+          -36.808804
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 6",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.01097,
+          -36.787705
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T16:59:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1172,
+    "kilometros_ruta": 6.34,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST105",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1784567-6",
+    "origen": {
+      "nombre": "Punto origen 7",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.030699,
+          -36.832485
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 7",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.053605,
+          -36.808613
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-26T09:31:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 2000,
+    "kilometros_ruta": 12.98,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST106",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1824567-7",
+    "origen": {
+      "nombre": "Punto origen 8",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.07058,
+          -36.795723
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 8",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.031977,
+          -36.782672
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T08:52:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1126,
+    "kilometros_ruta": 7.95,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST107",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1934567-8",
+    "origen": {
+      "nombre": "Punto origen 9",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.012742,
+          -36.836156
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 9",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.114229,
+          -36.814501
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T17:46:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1437,
+    "kilometros_ruta": 8.52,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST108",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.309Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.309Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1144567-9",
+    "origen": {
+      "nombre": "Punto origen 10",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.053165,
+          -36.849254
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 10",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.093863,
+          -36.823946
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T08:40:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2664,
+    "kilometros_ruta": 21.86,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST109",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1254567-0",
+    "origen": {
+      "nombre": "Punto origen 11",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.038542,
+          -36.865388
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 11",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.011891,
+          -36.813881
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-19T10:32:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1888,
+    "kilometros_ruta": 13.28,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST110",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1364567-1",
+    "origen": {
+      "nombre": "Punto origen 12",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.049018,
+          -36.866927
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 12",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.021039,
+          -36.843712
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T17:43:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2551,
+    "kilometros_ruta": 18.36,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST111",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1474567-2",
+    "origen": {
+      "nombre": "Punto origen 13",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.076924,
+          -36.824591
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 13",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.040383,
+          -36.841245
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T11:01:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2945,
+    "kilometros_ruta": 22.45,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST112",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1584567-3",
+    "origen": {
+      "nombre": "Punto origen 14",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.025634,
+          -36.787727
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 14",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.099556,
+          -36.839829
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T09:11:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1250,
+    "kilometros_ruta": 9.02,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST113",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1624567-4",
+    "origen": {
+      "nombre": "Punto origen 15",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.045229,
+          -36.825073
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 15",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.093682,
+          -36.834872
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T08:36:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1609,
+    "kilometros_ruta": 10.26,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST114",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1734567-5",
+    "origen": {
+      "nombre": "Punto origen 16",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.026452,
+          -36.848513
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 16",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.070584,
+          -36.76827
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T14:50:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1227,
+    "kilometros_ruta": 6.66,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST115",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1844567-6",
+    "origen": {
+      "nombre": "Punto origen 17",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.062379,
+          -36.852111
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 17",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.057721,
+          -36.793907
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-19T14:05:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2220,
+    "kilometros_ruta": 15.09,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST116",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1954567-7",
+    "origen": {
+      "nombre": "Punto origen 18",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.029181,
+          -36.827438
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 18",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.074179,
+          -36.863035
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T15:08:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2355,
+    "kilometros_ruta": 16.05,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST117",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1164567-8",
+    "origen": {
+      "nombre": "Punto origen 19",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.047936,
+          -36.843669
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 19",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.063907,
+          -36.780717
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-20T18:17:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2820,
+    "kilometros_ruta": 19.62,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST118",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1274567-9",
+    "origen": {
+      "nombre": "Punto origen 20",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.075223,
+          -36.822375
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 20",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.071044,
+          -36.835886
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T16:04:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1195,
+    "kilometros_ruta": 6.69,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST119",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1384567-0",
+    "origen": {
+      "nombre": "Punto origen 21",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.075364,
+          -36.832253
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 21",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.114929,
+          -36.851016
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-20T09:25:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2556,
+    "kilometros_ruta": 19.18,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST120",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1424567-1",
+    "origen": {
+      "nombre": "Punto origen 22",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.087942,
+          -36.817681
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 22",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.108949,
+          -36.86879
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T15:59:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1771,
+    "kilometros_ruta": 14.63,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST121",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1534567-2",
+    "origen": {
+      "nombre": "Punto origen 23",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.030172,
+          -36.860647
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 23",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.029385,
+          -36.807644
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-21T14:25:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1424,
+    "kilometros_ruta": 8.08,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST122",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1644567-3",
+    "origen": {
+      "nombre": "Punto origen 24",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.017547,
+          -36.837712
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 24",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.091185,
+          -36.762146
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T12:02:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1711,
+    "kilometros_ruta": 12.81,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST123",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1754567-4",
+    "origen": {
+      "nombre": "Punto origen 25",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.038021,
+          -36.857435
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 25",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.106012,
+          -36.798335
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T09:01:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1705,
+    "kilometros_ruta": 13.26,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST124",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1864567-5",
+    "origen": {
+      "nombre": "Punto origen 26",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.086663,
+          -36.801801
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 26",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.062184,
+          -36.75756
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-29T10:39:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1641,
+    "kilometros_ruta": 12.69,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST125",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1974567-6",
+    "origen": {
+      "nombre": "Punto origen 27",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.019354,
+          -36.825819
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 27",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.021411,
+          -36.758152
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-20T09:55:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2670,
+    "kilometros_ruta": 18.72,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST126",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1184567-7",
+    "origen": {
+      "nombre": "Punto origen 28",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.081423,
+          -36.819819
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 28",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.101703,
+          -36.812646
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T09:33:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2616,
+    "kilometros_ruta": 20.74,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST127",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.310Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.310Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1224567-8",
+    "origen": {
+      "nombre": "Punto origen 29",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.075629,
+          -36.820808
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 29",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -72.999944,
+          -36.837708
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T13:05:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1414,
+    "kilometros_ruta": 10.6,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST128",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1334567-9",
+    "origen": {
+      "nombre": "Punto origen 30",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.015238,
+          -36.790972
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 30",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.040102,
+          -36.812964
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T18:54:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2712,
+    "kilometros_ruta": 23.8,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST129",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1444567-0",
+    "origen": {
+      "nombre": "Punto origen 31",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.05296,
+          -36.835591
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 31",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.063796,
+          -36.78049
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T18:16:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 3117,
+    "kilometros_ruta": 20.42,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST130",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1554567-1",
+    "origen": {
+      "nombre": "Punto origen 32",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.078893,
+          -36.803916
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 32",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.066112,
+          -36.789486
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T14:53:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1133,
+    "kilometros_ruta": 7,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST131",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1664567-2",
+    "origen": {
+      "nombre": "Punto origen 33",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.018104,
+          -36.805704
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 33",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.084433,
+          -36.819658
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T18:09:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1826,
+    "kilometros_ruta": 12.88,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST132",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1774567-3",
+    "origen": {
+      "nombre": "Punto origen 34",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.056385,
+          -36.812819
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 34",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.067603,
+          -36.787585
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-22T07:13:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2243,
+    "kilometros_ruta": 14.25,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST133",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1884567-4",
+    "origen": {
+      "nombre": "Punto origen 35",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.039322,
+          -36.818656
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 35",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.014551,
+          -36.789129
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-19T08:36:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2735,
+    "kilometros_ruta": 22.28,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST134",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1924567-5",
+    "origen": {
+      "nombre": "Punto origen 36",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.08618,
+          -36.858921
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 36",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.108879,
+          -36.757641
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-20T15:00:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1579,
+    "kilometros_ruta": 10.45,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST135",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1134567-6",
+    "origen": {
+      "nombre": "Punto origen 37",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.077089,
+          -36.809555
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 37",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.083436,
+          -36.813769
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T07:11:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1941,
+    "kilometros_ruta": 13.48,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST136",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1244567-7",
+    "origen": {
+      "nombre": "Punto origen 38",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.084515,
+          -36.790141
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 38",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.015194,
+          -36.829529
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T14:58:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2115,
+    "kilometros_ruta": 16.89,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST137",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1354567-8",
+    "origen": {
+      "nombre": "Punto origen 39",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.042186,
+          -36.858542
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 39",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.021831,
+          -36.761495
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T12:51:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1750,
+    "kilometros_ruta": 10.89,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST138",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1464567-9",
+    "origen": {
+      "nombre": "Punto origen 40",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.026761,
+          -36.853408
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 40",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.062131,
+          -36.810455
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-26T12:17:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1460,
+    "kilometros_ruta": 9.13,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST139",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1574567-0",
+    "origen": {
+      "nombre": "Punto origen 41",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.050036,
+          -36.813682
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 41",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.043876,
+          -36.851625
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-19T17:02:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 758,
+    "kilometros_ruta": 4.1,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST140",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1684567-1",
+    "origen": {
+      "nombre": "Punto origen 42",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.01247,
+          -36.795641
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 42",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.071586,
+          -36.833275
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T13:43:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2473,
+    "kilometros_ruta": 16.16,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST141",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1724567-2",
+    "origen": {
+      "nombre": "Punto origen 43",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.046983,
+          -36.85192
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 43",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.073711,
+          -36.86888
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T07:58:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1360,
+    "kilometros_ruta": 9.57,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST142",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1834567-3",
+    "origen": {
+      "nombre": "Punto origen 44",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.042415,
+          -36.866297
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 44",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.010311,
+          -36.773547
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T07:14:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2154,
+    "kilometros_ruta": 16.16,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST143",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1944567-4",
+    "origen": {
+      "nombre": "Punto origen 45",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.019396,
+          -36.847958
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 45",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.015474,
+          -36.825805
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-19T07:40:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "Puntual",
+    "precio": 2434,
+    "kilometros_ruta": 18.96,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST144",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1154567-5",
+    "origen": {
+      "nombre": "Punto origen 46",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.031932,
+          -36.803038
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 46",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.102966,
+          -36.83983
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T08:38:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1560,
+    "kilometros_ruta": 10.58,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST145",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1264567-6",
+    "origen": {
+      "nombre": "Punto origen 47",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.022654,
+          -36.82023
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 47",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.069448,
+          -36.807271
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T10:03:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2359,
+    "kilometros_ruta": 19.23,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST146",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1374567-7",
+    "origen": {
+      "nombre": "Punto origen 48",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.079192,
+          -36.837874
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 48",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.03769,
+          -36.828295
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-25T13:12:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 892,
+    "kilometros_ruta": 4.51,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST147",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1484567-8",
+    "origen": {
+      "nombre": "Punto origen 49",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.049167,
+          -36.856758
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 49",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.01436,
+          -36.851806
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T15:44:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1301,
+    "kilometros_ruta": 9.39,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST148",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1524567-9",
+    "origen": {
+      "nombre": "Punto origen 50",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.033959,
+          -36.850803
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 50",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.078732,
+          -36.808895
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-29T12:16:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 898,
+    "kilometros_ruta": 5.62,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST149",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1634567-0",
+    "origen": {
+      "nombre": "Punto origen 51",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.041377,
+          -36.803328
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 51",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.028085,
+          -36.776583
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-26T10:02:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1119,
+    "kilometros_ruta": 7.06,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST150",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1744567-1",
+    "origen": {
+      "nombre": "Punto origen 52",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.030796,
+          -36.810991
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 52",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.071917,
+          -36.779232
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T15:48:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1266,
+    "kilometros_ruta": 7.35,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST151",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.311Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.311Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1854567-2",
+    "origen": {
+      "nombre": "Punto origen 53",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.043451,
+          -36.826987
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 53",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.059768,
+          -36.8683
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-22T08:25:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2563,
+    "kilometros_ruta": 16.43,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST152",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1964567-3",
+    "origen": {
+      "nombre": "Punto origen 54",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.049742,
+          -36.794037
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 54",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.003541,
+          -36.853195
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T17:30:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1907,
+    "kilometros_ruta": 15.79,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST153",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1174567-4",
+    "origen": {
+      "nombre": "Punto origen 55",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.026897,
+          -36.824513
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 55",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.11054,
+          -36.768262
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-25T13:26:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1664,
+    "kilometros_ruta": 13.15,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST154",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1284567-5",
+    "origen": {
+      "nombre": "Punto origen 56",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.053513,
+          -36.841258
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 56",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.102598,
+          -36.813066
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T11:20:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1001,
+    "kilometros_ruta": 6.34,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST155",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1324567-6",
+    "origen": {
+      "nombre": "Punto origen 57",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.040879,
+          -36.865963
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 57",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.08554,
+          -36.835408
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T12:36:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1526,
+    "kilometros_ruta": 11.58,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST156",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1434567-7",
+    "origen": {
+      "nombre": "Punto origen 58",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.058347,
+          -36.857587
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 58",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.100578,
+          -36.853292
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-22T09:46:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2285,
+    "kilometros_ruta": 15.05,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST157",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1544567-8",
+    "origen": {
+      "nombre": "Punto origen 59",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.025585,
+          -36.803804
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 59",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.088769,
+          -36.836882
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-29T14:54:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1122,
+    "kilometros_ruta": 5.89,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST158",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1654567-9",
+    "origen": {
+      "nombre": "Punto origen 60",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.023425,
+          -36.855727
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 60",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.091379,
+          -36.858716
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-25T18:07:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 912,
+    "kilometros_ruta": 4.68,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST159",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1764567-0",
+    "origen": {
+      "nombre": "Punto origen 61",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.085898,
+          -36.811073
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 61",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.081645,
+          -36.811481
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T07:28:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1563,
+    "kilometros_ruta": 12.13,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST160",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1874567-1",
+    "origen": {
+      "nombre": "Punto origen 62",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.069183,
+          -36.827761
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 62",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.06216,
+          -36.860692
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-19T14:09:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1020,
+    "kilometros_ruta": 6.01,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST161",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1984567-2",
+    "origen": {
+      "nombre": "Punto origen 63",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.07624,
+          -36.864202
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 63",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.093827,
+          -36.810832
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T08:48:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2255,
+    "kilometros_ruta": 16.86,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST162",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1124567-3",
+    "origen": {
+      "nombre": "Punto origen 64",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.039974,
+          -36.811078
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 64",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.013051,
+          -36.830611
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T08:07:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1063,
+    "kilometros_ruta": 5.73,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST163",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1234567-4",
+    "origen": {
+      "nombre": "Punto origen 65",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.051449,
+          -36.800473
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 65",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.033554,
+          -36.817059
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T12:26:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2270,
+    "kilometros_ruta": 15.55,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST164",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1344567-5",
+    "origen": {
+      "nombre": "Punto origen 66",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.034318,
+          -36.796772
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 66",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.062416,
+          -36.771599
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-30T13:37:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 3397,
+    "kilometros_ruta": 23.13,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST165",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1454567-6",
+    "origen": {
+      "nombre": "Punto origen 67",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.019994,
+          -36.842174
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 67",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.020244,
+          -36.773259
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-30T11:00:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 860,
+    "kilometros_ruta": 4.38,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST166",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1564567-7",
+    "origen": {
+      "nombre": "Punto origen 68",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.020586,
+          -36.8535
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 68",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.036764,
+          -36.785808
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-25T08:13:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1446,
+    "kilometros_ruta": 9.22,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST167",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1674567-8",
+    "origen": {
+      "nombre": "Punto origen 69",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.05147,
+          -36.831512
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 69",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.109757,
+          -36.784572
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-26T10:22:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1602,
+    "kilometros_ruta": 10.95,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST168",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1784567-9",
+    "origen": {
+      "nombre": "Punto origen 70",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.051761,
+          -36.801651
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 70",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.049303,
+          -36.848045
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-29T15:47:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1712,
+    "kilometros_ruta": 10.23,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST169",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1824567-0",
+    "origen": {
+      "nombre": "Punto origen 71",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.031701,
+          -36.825836
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 71",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.030293,
+          -36.76336
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-29T09:30:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1400,
+    "kilometros_ruta": 10.38,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST170",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.312Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.312Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1934567-1",
+    "origen": {
+      "nombre": "Punto origen 72",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.048781,
+          -36.803414
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 72",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.084175,
+          -36.814107
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-21T07:04:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 992,
+    "kilometros_ruta": 4.97,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST171",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1144567-2",
+    "origen": {
+      "nombre": "Punto origen 73",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.083465,
+          -36.846687
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 73",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.032505,
+          -36.869479
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T11:54:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1255,
+    "kilometros_ruta": 7.38,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST172",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1254567-3",
+    "origen": {
+      "nombre": "Punto origen 74",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.05425,
+          -36.813509
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 74",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.024003,
+          -36.824749
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-30T15:29:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2323,
+    "kilometros_ruta": 20.16,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST173",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1364567-4",
+    "origen": {
+      "nombre": "Punto origen 75",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.020717,
+          -36.822954
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 75",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.08486,
+          -36.791781
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T14:06:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1737,
+    "kilometros_ruta": 10.39,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST174",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1474567-5",
+    "origen": {
+      "nombre": "Punto origen 76",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.061589,
+          -36.802262
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 76",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -72.996406,
+          -36.851448
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T16:52:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1290,
+    "kilometros_ruta": 9.47,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST175",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1584567-6",
+    "origen": {
+      "nombre": "Punto origen 77",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.028535,
+          -36.865623
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 77",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.077903,
+          -36.828593
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-20T07:38:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1010,
+    "kilometros_ruta": 5.17,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST176",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1624567-7",
+    "origen": {
+      "nombre": "Punto origen 78",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.051434,
+          -36.849806
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 78",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.054905,
+          -36.872563
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T12:24:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2333,
+    "kilometros_ruta": 18.43,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST177",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1734567-8",
+    "origen": {
+      "nombre": "Punto origen 79",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.052879,
+          -36.792394
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 79",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.029832,
+          -36.837505
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T15:04:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1814,
+    "kilometros_ruta": 11.92,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST178",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1844567-9",
+    "origen": {
+      "nombre": "Punto origen 80",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.077617,
+          -36.822074
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 80",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.098767,
+          -36.769419
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T17:38:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1665,
+    "kilometros_ruta": 9.8,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST179",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1954567-0",
+    "origen": {
+      "nombre": "Punto origen 81",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.057496,
+          -36.826907
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 81",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.109931,
+          -36.869724
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T16:22:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1604,
+    "kilometros_ruta": 10.63,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST180",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1164567-1",
+    "origen": {
+      "nombre": "Punto origen 82",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.032158,
+          -36.828326
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 82",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.005018,
+          -36.843649
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-26T11:34:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1111,
+    "kilometros_ruta": 7.05,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST181",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1274567-2",
+    "origen": {
+      "nombre": "Punto origen 83",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.07477,
+          -36.826798
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 83",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.041024,
+          -36.795224
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-20T15:46:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2963,
+    "kilometros_ruta": 20.13,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST182",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1384567-3",
+    "origen": {
+      "nombre": "Punto origen 84",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.036713,
+          -36.846803
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 84",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.025271,
+          -36.758279
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T10:18:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2498,
+    "kilometros_ruta": 21.24,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST183",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1424567-4",
+    "origen": {
+      "nombre": "Punto origen 85",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.039108,
+          -36.866876
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 85",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.01137,
+          -36.844823
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T09:42:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2230,
+    "kilometros_ruta": 18.86,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST184",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1534567-5",
+    "origen": {
+      "nombre": "Punto origen 86",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.03938,
+          -36.803699
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 86",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.0439,
+          -36.785698
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-29T09:37:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2181,
+    "kilometros_ruta": 14.23,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST185",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1644567-6",
+    "origen": {
+      "nombre": "Punto origen 87",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.015193,
+          -36.863103
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 87",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.054318,
+          -36.83169
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T08:25:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1924,
+    "kilometros_ruta": 16.12,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST186",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1754567-7",
+    "origen": {
+      "nombre": "Punto origen 88",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.058599,
+          -36.798848
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 88",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.042749,
+          -36.864493
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-27T11:11:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2263,
+    "kilometros_ruta": 16.66,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST187",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1864567-8",
+    "origen": {
+      "nombre": "Punto origen 89",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.01106,
+          -36.843536
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 89",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.035601,
+          -36.842848
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-23T13:12:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2740,
+    "kilometros_ruta": 17.98,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST188",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1974567-9",
+    "origen": {
+      "nombre": "Punto origen 90",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.06664,
+          -36.810805
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 90",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.057791,
+          -36.800861
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T11:54:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2915,
+    "kilometros_ruta": 19.55,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST189",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1184567-0",
+    "origen": {
+      "nombre": "Punto origen 91",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.07233,
+          -36.790829
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 91",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -72.996351,
+          -36.831728
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-19T11:07:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 2238,
+    "kilometros_ruta": 16.23,
+    "plazas_disponibles": 2,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST190",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1224567-1",
+    "origen": {
+      "nombre": "Punto origen 92",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.088386,
+          -36.810255
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 92",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.032278,
+          -36.849024
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-18T14:34:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 3069,
+    "kilometros_ruta": 20.72,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST191",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.313Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.313Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1334567-2",
+    "origen": {
+      "nombre": "Punto origen 93",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.073619,
+          -36.833918
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 93",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.00691,
+          -36.836119
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-30T14:16:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 1427,
+    "kilometros_ruta": 8.2,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST192",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1444567-3",
+    "origen": {
+      "nombre": "Punto origen 94",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.021524,
+          -36.855521
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 94",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.007434,
+          -36.858324
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-26T12:13:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 812,
+    "kilometros_ruta": 4.98,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST193",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1554567-4",
+    "origen": {
+      "nombre": "Punto origen 95",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.057867,
+          -36.848269
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 95",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.112925,
+          -36.779035
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-28T09:16:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1625,
+    "kilometros_ruta": 9.8,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST194",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1664567-5",
+    "origen": {
+      "nombre": "Punto origen 96",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.050988,
+          -36.831702
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 96",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.063848,
+          -36.803617
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-17T12:27:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 15 minutos",
+    "precio": 1865,
+    "kilometros_ruta": 12.31,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST195",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1774567-6",
+    "origen": {
+      "nombre": "Punto origen 97",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.017069,
+          -36.79736
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 97",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.066018,
+          -36.805652
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-26T08:44:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": true,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 2358,
+    "kilometros_ruta": 18.3,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST196",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1884567-7",
+    "origen": {
+      "nombre": "Punto origen 98",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.023479,
+          -36.8283
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 98",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.053217,
+          -36.776735
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T10:31:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 3,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 5 minutos",
+    "precio": 1815,
+    "kilometros_ruta": 15.04,
+    "plazas_disponibles": 3,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST197",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1924567-8",
+    "origen": {
+      "nombre": "Punto origen 99",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.036507,
+          -36.843638
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 99",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.046185,
+          -36.852091
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-20T08:28:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 5,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "± 10 minutos",
+    "precio": 2395,
+    "kilometros_ruta": 18.55,
+    "plazas_disponibles": 5,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST198",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  },
+  {
+    "usuario_rut": "1134567-9",
+    "origen": {
+      "nombre": "Punto origen 100",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.082038,
+          -36.790939
+        ]
+      }
+    },
+    "destino": {
+      "nombre": "Punto destino 100",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [
+          -73.058503,
+          -36.758313
+        ]
+      }
+    },
+    "fecha_ida": "2025-10-24T13:10:00.000Z",
+    "fecha_vuelta": null,
+    "viaje_ida_vuelta": false,
+    "max_pasajeros": 4,
+    "solo_mujeres": false,
+    "flexibilidad_salida": "Puntual",
+    "precio": 1211,
+    "kilometros_ruta": 7,
+    "plazas_disponibles": 4,
+    "comentarios": "Viaje de prueba generado automáticamente.",
+    "vehiculo_patente": "TEST199",
+    "pasajeros": [],
+    "estado": "activo",
+    "fecha_creacion": "2025-10-17T01:12:55.314Z",
+    "fecha_actualizacion": "2025-10-17T01:12:55.314Z",
+    "fecha_finalizacion": null,
+    "distancia_origen": null,
+    "distancia_destino": null,
+    "distancia_total": null,
+    "tipo_prueba": "concepcion-demo"
+  }
+]

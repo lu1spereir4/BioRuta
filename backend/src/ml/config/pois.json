@@ -1,0 +1,37 @@
+[
+  {
+    "nombre": "Terminal de Buses Collao",
+    "lat": -36.822745,
+    "lng": -73.038681
+  },
+  {
+    "nombre": "Aeródromo Carriel Sur",
+    "lat": -36.779473,
+    "lng": -73.063153
+  },
+  {
+    "nombre": "Plaza de la Independencia",
+    "lat": -36.826997,
+    "lng": -73.049683
+  },
+  {
+    "nombre": "Mall Plaza Trébol",
+    "lat": -36.805735,
+    "lng": -73.059431
+  },
+  {
+    "nombre": "Playa Blanca",
+    "lat": -36.793197,
+    "lng": -73.15418
+  },
+  {
+    "nombre": "Lomas San Andrés",
+    "lat": -36.814885,
+    "lng": -73.059273
+  },
+  {
+    "nombre": "Puerto de Talcahuano",
+    "lat": -36.714417,
+    "lng": -73.116667
+  }
+]

@@ -90,6 +90,7 @@ BioRuta es una aplicación móvil innovadora diseñada para optimizar el transpo
 - ✅ Filtros por fecha, precio y disponibilidad
 - ✅ Vista de mapa interactiva
 - ✅ Gestión de solicitudes de pasajeros
+- ✅ Motor de matching con ranking ML y dataset de prueba para Concepción
 
 ### Comunicación
 - ✅ Chat grupal por viaje

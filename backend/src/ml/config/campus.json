@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Universidad de Concepción - Campus Central",
+    "lat": -36.827222,
+    "lng": -73.050278
+  },
+  {
+    "nombre": "Universidad del Bío-Bío - Sede Concepción",
+    "lat": -36.828861,
+    "lng": -73.054425
+  },
+  {
+    "nombre": "Universidad Técnica Federico Santa María - Sede Concepción",
+    "lat": -36.835062,
+    "lng": -73.04554
+  },
+  {
+    "nombre": "Universidad San Sebastián - Campus Las Tres Pascualas",
+    "lat": -36.796887,
+    "lng": -73.054918
+  },
+  {
+    "nombre": "DUOC UC - Sede San Andrés",
+    "lat": -36.828107,
+    "lng": -73.051671
+  },
+  {
+    "nombre": "INACAP Concepción-Talcahuano",
+    "lat": -36.78674,
+    "lng": -73.110769
+  }
+]
