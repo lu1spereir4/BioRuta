@@ -11,6 +11,7 @@ import contactoEmergenciaRoutes from "./contactoEmergencia.routes.js";
 import peticionSupervisionRoutes from "./peticionSupervision.routes.js";
 import viajeRoutes from "./viaje.routes.js";
 import transaccionRoutes from "./transaccion.routes.js";
+import matchingRoutes from "./matching.routes.js";
 
 const router = Router();
 
@@ -26,4 +27,5 @@ router
     .use("/peticiones-supervision", peticionSupervisionRoutes)
     .use("/viajes", viajeRoutes)
     .use("/transacciones", transaccionRoutes)
+    .use("/matching", matchingRoutes)
 export default router;
